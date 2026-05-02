@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Arrivals — Rose Candle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>tailwind.config={theme:{extend:{colors:{'cream':'#F5F0E8','brown-dark':'#2C1810','brown-mid':'#4A2512','brown-tan':'#C4956A','rose-red':'#C8402A'},fontFamily:{'playfair':['"Playfair Display"','serif'],'inter':['Inter','sans-serif']}}}}</script>
+  <style>
+    body{background-color:#F5F0E8;}
+    #shop-modal{display:none;}#shop-modal.open{display:flex;}
+    .modal-overlay{animation:fadeIn .2s ease;}.modal-panel{animation:slideUp .3s ease;}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes slideUp{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+    .step-dot{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;transition:all .3s;}
+    .step-dot.active{background:#2C1810;color:#F5F0E8;}.step-dot.done{background:#C4956A;color:#fff;}.step-dot.pending{background:#E0D8D0;color:#9A8878;}
+    .step-line{flex:1;height:1px;background:#E0D8D0;margin:0 4px;}.step-line.done{background:#C4956A;}
+    .qty-btn{width:28px;height:28px;border:1px solid #D8CFC4;background:#F5F0E8;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;}
+    .qty-btn:hover{background:#E8E0D8;}
+    .card-visual{width:100%;height:50px;border-radius:8px;background:linear-gradient(135deg,#2C1810 0%,#4A2512 50%,#C4956A 100%);display:flex;align-items:center;justify-content:space-between;padding:0 14px;margin-bottom:8px;}
+    .form-input{width:100%;border:1px solid #D8CFC4;background:#FDFAF6;padding:9px 12px;font-size:13px;font-family:Inter,sans-serif;outline:none;transition:border .2s;border-radius:2px;}
+    .form-input:focus{border-color:#C4956A;}
+    .check-circle{width:64px;height:64px;border-radius:50%;background:#C4956A;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
+    .add-item-card{border:1px solid #E0D8D0;background:#FDFAF6;padding:8px;display:flex;align-items:center;gap:8px;cursor:pointer;transition:border-color .2s;border-radius:2px;}
+    .card-type-btn{padding:6px 18px;border:1px solid #D8CFC4;font-size:11px;cursor:pointer;transition:all .2s;font-family:Inter,sans-serif;font-weight:500;border-radius:2px;}
+    .card-type-btn.active{border-color:#2C1810;background:#2C1810;color:#F5F0E8;}
+  </style>
+</head>
+<body class="font-inter">
+
+<!-- NAV -->
+<nav class="bg-brown-dark text-white">
+  <div class="flex items-center justify-between px-10" style="min-height:52px;">
+    <div class="flex items-center gap-7">
+      <a href="shop-all.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Shop All</a>
+      <a href="new-arrivals.html" class="text-[10px] tracking-[0.18em] uppercase font-semibold">New Arrivals</a>
+      <a href="collections.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Collections</a>
+      <a href="scents.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Scents</a>
+    </div>
+    <a href="index.html" class="flex flex-col items-center py-1.5">
+      <img src="logo.png" alt="Rose Candle" class="h-9 w-9 rounded-full object-cover" style="background:#F5F0E8;">
+      <span class="text-[9px] tracking-[0.35em] uppercase font-playfair mt-0.5">Rose Candle</span>
+    </a>
+    <div class="flex items-center gap-7">
+      <a href="about.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">About</a>
+      <a href="gift-sets.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Gift Sets</a>
+      <a href="explore.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Explore</a>
+      <svg onclick="openModal('citrus')" class="w-4 h-4 cursor-pointer hover:opacity-60 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"/></svg>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative overflow-hidden" style="height:320px;background:#2C1810;">
+  <img src="types of several flavors.png" alt="New Arrivals" class="absolute inset-0 w-full h-full object-cover opacity-30" style="object-position:center 30%;">
+  <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-10">
+    <span class="inline-block border border-rose-red text-rose-red text-[10px] tracking-[0.25em] uppercase px-4 py-1.5 mb-4">Just Arrived</span>
+    <h1 class="font-playfair italic text-5xl text-white mb-3">New Arrivals</h1>
+    <p class="text-[13px] text-brown-tan max-w-sm">Fresh from our workshop — new scents and limited seasonal editions, hand-poured just for you.</p>
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<div class="bg-rose-red text-white text-center py-3 px-10">
+  <p class="text-[11px] tracking-[0.2em] uppercase">Limited time · 20% off all new arrivals with code <strong>NEWROSE</strong></p>
+</div>
+
+<!-- FEATURED NEW ARRIVALS -->
+<section class="px-10 py-14">
+  <div class="text-center mb-10">
+    <p class="text-[10px] tracking-[0.25em] uppercase text-brown-tan mb-2">Newly Launched</p>
+    <h2 class="font-playfair text-3xl text-brown-dark">Our Latest Scents</h2>
+  </div>
+
+  <!-- Featured 3-up -->
+  <div class="grid grid-cols-3 gap-8 max-w-5xl mx-auto mb-16">
+
+    <!-- Citrus — New -->
+    <div>
+      <div class="relative overflow-hidden mb-4" style="height:320px;">
+        <img src="types of several flavors.png" alt="Citrus" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" style="object-position:78% 80%;">
+        <div class="absolute top-4 left-4 bg-rose-red text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1.5">New</div>
+      </div>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Citrus · Energising</p>
+      <h3 class="font-playfair text-xl text-brown-dark mb-2">Citrus</h3>
+      <p class="text-[12px] text-brown-tan leading-relaxed mb-3">Zesty blood orange and lemon peel over white tea. Bright, clean, and uplifting for any space.</p>
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-sm font-semibold text-brown-dark">599 EGP</span>
+        <span class="text-[10px] text-brown-tan line-through mr-1">749 EGP</span>
+      </div>
+      <button onclick="openModal('citrus')" class="w-full bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase py-3 hover:bg-brown-mid transition-colors">Shop Now</button>
+    </div>
+
+    <!-- Coconut — New -->
+    <div>
+      <div class="relative overflow-hidden mb-4" style="height:320px;">
+        <img src="coconut.png" alt="Coconut" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+        <div class="absolute top-4 left-4 bg-rose-red text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1.5">New</div>
+      </div>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Tropical · Fresh</p>
+      <h3 class="font-playfair text-xl text-brown-dark mb-2">Coconut</h3>
+      <p class="text-[12px] text-brown-tan leading-relaxed mb-3">Sun-drenched coconut with a light, breezy sweetness. Your favourite summer getaway in a candle.</p>
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-sm font-semibold text-brown-dark">599 EGP</span>
+        <span class="text-[10px] text-brown-tan line-through mr-1">749 EGP</span>
+      </div>
+      <button onclick="openModal('coconut')" class="w-full bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase py-3 hover:bg-brown-mid transition-colors">Shop Now</button>
+    </div>
+
+    <!-- Sandalwood — New Season -->
+    <div>
+      <div class="relative overflow-hidden mb-4" style="height:320px;">
+        <img src="Sandalwood.png" alt="Sandalwood" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+        <div class="absolute top-4 left-4 bg-brown-tan text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1.5">Seasonal</div>
+      </div>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Woody · Deep</p>
+      <h3 class="font-playfair text-xl text-brown-dark mb-2">Sandalwood</h3>
+      <p class="text-[12px] text-brown-tan leading-relaxed mb-3">Rich sandalwood with cedar and warm amber base notes. Grounding, meditative, sophisticated.</p>
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-sm font-semibold text-brown-dark">699 EGP</span>
+        <span class="text-[10px] text-brown-tan line-through mr-1">875 EGP</span>
+      </div>
+      <button onclick="openModal('sandalwood')" class="w-full bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase py-3 hover:bg-brown-mid transition-colors">Shop Now</button>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="flex items-center gap-6 mb-10 max-w-5xl mx-auto">
+    <div class="flex-1 h-px bg-[#D8CFC4]"></div>
+    <p class="text-[10px] tracking-[0.25em] uppercase text-brown-tan">The Full Collection</p>
+    <div class="flex-1 h-px bg-[#D8CFC4]"></div>
+  </div>
+
+  <!-- Other products — smaller cards -->
+  <div class="grid grid-cols-3 gap-6 max-w-5xl mx-auto">
+    <div class="flex gap-4 border border-[#D8CFC4] p-4 bg-[#FDFAF6] hover:border-brown-tan transition-colors">
+      <img src="examples.png" alt="Rose" class="w-20 h-20 object-cover rounded-sm flex-none">
+      <div class="flex-1"><p class="text-[10px] tracking-[0.15em] uppercase text-brown-tan mb-1">Floral</p><h4 class="font-playfair text-lg text-brown-dark mb-1">Rose</h4><p class="text-sm font-semibold text-brown-dark mb-3">599 EGP</p><button onclick="openModal('rose')" class="text-[9px] tracking-[0.2em] uppercase text-brown-dark underline hover:text-brown-tan">Shop Now</button></div>
+    </div>
+    <div class="flex gap-4 border border-[#D8CFC4] p-4 bg-[#FDFAF6] hover:border-brown-tan transition-colors">
+      <img src="lavander.png" alt="Lavender" class="w-20 h-20 object-cover rounded-sm flex-none">
+      <div class="flex-1"><p class="text-[10px] tracking-[0.15em] uppercase text-brown-tan mb-1">Herbal</p><h4 class="font-playfair text-lg text-brown-dark mb-1">Lavender</h4><p class="text-sm font-semibold text-brown-dark mb-3">599 EGP</p><button onclick="openModal('lavender')" class="text-[9px] tracking-[0.2em] uppercase text-brown-dark underline hover:text-brown-tan">Shop Now</button></div>
+    </div>
+    <div class="flex gap-4 border border-[#D8CFC4] p-4 bg-[#FDFAF6] hover:border-brown-tan transition-colors">
+      <img src="vanilla.png" alt="Vanilla" class="w-20 h-20 object-cover rounded-sm flex-none">
+      <div class="flex-1"><p class="text-[10px] tracking-[0.15em] uppercase text-brown-tan mb-1">Sweet</p><h4 class="font-playfair text-lg text-brown-dark mb-1">Vanilla</h4><p class="text-sm font-semibold text-brown-dark mb-3">599 EGP</p><button onclick="openModal('vanilla')" class="text-[9px] tracking-[0.2em] uppercase text-brown-dark underline hover:text-brown-tan">Shop Now</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-cream border-t border-[#D8CFC4] pt-10 pb-6 px-10 flex justify-between items-start">
+  <div class="flex flex-col gap-3">
+    <a href="shop-all.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Shop All</a>
+    <a href="new-arrivals.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">New Arrivals</a>
+    <a href="gift-sets.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Gift Sets</a>
+    <a href="about.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Our Story</a>
+    <a href="explore.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Journal</a>
+  </div>
+  <p class="text-[10px] text-brown-tan self-end">© 2024 Rose Candle. All rights reserved.</p>
+</footer>
+
+<!-- MODAL -->
+<div id="shop-modal" class="modal-overlay fixed inset-0 z-50 items-center justify-center" style="background:rgba(20,10,6,0.75);">
+  <div class="modal-panel bg-cream w-full max-w-2xl mx-4 rounded-sm shadow-2xl" style="max-height:92vh;display:flex;flex-direction:column;">
+    <div class="flex items-center justify-between px-7 py-4 border-b border-[#D8CFC4]"><div class="flex items-center gap-3"><img src="logo.png" alt="" class="w-8 h-8 rounded-full object-cover" style="background:#F5F0E8;"><span class="font-playfair text-brown-dark tracking-widest uppercase text-sm">Rose Candle</span></div><button onclick="closeModal()" class="text-brown-tan hover:text-brown-dark text-2xl leading-none">×</button></div>
+    <div class="flex items-center px-7 py-4 border-b border-[#D8CFC4]"><div id="dot-1" class="step-dot active">1</div><div id="line-1" class="step-line"></div><div id="dot-2" class="step-dot pending">2</div><div id="line-2" class="step-line"></div><div id="dot-3" class="step-dot pending">3</div><div id="line-3" class="step-line"></div><div id="dot-4" class="step-dot pending">4</div><div class="ml-4 flex gap-6 text-[11px] text-brown-tan"><span id="label-1" class="font-medium text-brown-dark">Cart</span><span id="label-2">Shipping</span><span id="label-3">Payment</span><span id="label-4">Done</span></div></div>
+    <div class="flex-1 overflow-y-auto px-7 py-6">
+      <div id="step-1"><h3 class="font-playfair text-brown-dark text-xl mb-5">Your Cart</h3><div class="flex gap-4 mb-6 p-4 border border-[#D8CFC4] bg-[#FDFAF6]"><img id="cart-img" src="examples.png" alt="" class="w-24 h-24 object-cover rounded-sm flex-none"><div class="flex-1"><p id="cart-name" class="text-[11px] tracking-[0.15em] uppercase text-brown-dark font-semibold mb-1"></p><p id="cart-desc" class="text-[12px] text-brown-tan mb-3"></p><div class="flex items-center justify-between"><div class="flex items-center gap-1"><button class="qty-btn" onclick="changeQty('main',-1)">−</button><span id="qty-main" class="w-10 text-center text-sm font-medium text-brown-dark">1</span><button class="qty-btn" onclick="changeQty('main',1)">+</button></div><span id="cart-price" class="text-sm font-semibold text-brown-dark"></span></div></div></div><p class="text-[11px] tracking-[0.15em] uppercase text-brown-tan mb-3">Add More Flavors</p><div id="add-items-grid" class="grid grid-cols-3 gap-2 mb-6"></div><div class="border-t border-[#D8CFC4] pt-4 mb-6"><div class="flex justify-between text-[13px] mb-1"><span class="text-brown-tan">Subtotal</span><span id="subtotal" class="text-brown-dark font-medium"></span></div><div class="flex justify-between text-[13px]"><span class="text-brown-tan">Shipping</span><span class="text-brown-tan italic">Calculated next</span></div></div><button onclick="goStep(2)" class="w-full bg-brown-dark text-white text-[11px] tracking-[0.2em] uppercase py-3.5 hover:bg-brown-mid transition-colors">Continue to Shipping →</button></div>
+      <div id="step-2" style="display:none;"><h3 class="font-playfair text-brown-dark text-xl mb-5">Shipping Details</h3><div class="grid grid-cols-2 gap-3 mb-3"><div><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">First Name</label><input id="s-fname" type="text" class="form-input" placeholder="Sara"></div><div><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Last Name</label><input id="s-lname" type="text" class="form-input" placeholder="Ahmed"></div></div><div class="mb-3"><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Phone Number</label><input id="s-phone" type="tel" class="form-input" placeholder="+20 10X XXX XXXX"></div><div class="mb-3"><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Street Address</label><input id="s-addr" type="text" class="form-input" placeholder="12 El-Nile St, Apt 4"></div><div class="grid grid-cols-2 gap-3 mb-3"><div><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Governorate 🇪🇬</label><select id="s-gov" class="form-input" onchange="updateShipping()"><option value="">— Select Governorate —</option><option value="35">Cairo — 35 EGP</option><option value="35">Giza — 35 EGP</option><option value="40">Qalyubia — 40 EGP</option><option value="45">Monufia — 45 EGP</option><option value="50">Alexandria — 50 EGP</option><option value="50">Sharqia — 50 EGP</option><option value="50">Dakahlia — 50 EGP</option><option value="50">Gharbia — 50 EGP</option><option value="50">Beheira — 50 EGP</option><option value="50">Ismailia — 50 EGP</option><option value="55">Kafr El-Sheikh — 55 EGP</option><option value="55">Damietta — 55 EGP</option><option value="55">Faiyum — 55 EGP</option><option value="60">Port Said — 60 EGP</option><option value="60">Suez — 60 EGP</option><option value="60">Beni Suef — 60 EGP</option><option value="65">Minya — 65 EGP</option><option value="70">Asyut — 70 EGP</option><option value="70">Sohag — 70 EGP</option><option value="70">Qena — 70 EGP</option><option value="70">Luxor — 70 EGP</option><option value="75">Aswan — 75 EGP</option><option value="75">Red Sea — 75 EGP</option><option value="75">North Sinai — 75 EGP</option><option value="80">South Sinai — 80 EGP</option><option value="80">Matrouh — 80 EGP</option><option value="85">New Valley — 85 EGP</option></select></div><div><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">City / District</label><input id="s-city" type="text" class="form-input" placeholder="Heliopolis"></div></div><div class="border-t border-[#D8CFC4] pt-4 mb-6"><div class="flex justify-between text-[13px] mb-1"><span class="text-brown-tan">Items Subtotal</span><span id="ship-subtotal" class="text-brown-dark font-medium"></span></div><div class="flex justify-between text-[13px] mb-1"><span class="text-brown-tan">Shipping</span><span id="ship-cost" class="text-brown-dark font-medium">— EGP</span></div><div class="flex justify-between text-[14px] font-semibold mt-2 pt-2 border-t border-[#D8CFC4]"><span class="text-brown-dark">Total</span><span id="ship-total" class="text-brown-dark"></span></div></div><div class="flex gap-3"><button onclick="goStep(1)" class="flex-none border border-[#D8CFC4] text-brown-tan text-[11px] tracking-[0.15em] uppercase px-6 py-3.5 hover:border-brown-tan transition-colors">← Back</button><button onclick="goStep(3)" class="flex-1 bg-brown-dark text-white text-[11px] tracking-[0.2em] uppercase py-3.5 hover:bg-brown-mid transition-colors">Continue to Payment →</button></div></div>
+      <div id="step-3" style="display:none;"><h3 class="font-playfair text-brown-dark text-xl mb-5">Payment</h3><div class="flex gap-2 mb-5"><button id="btn-visa" class="card-type-btn active" onclick="setCardType('visa')"><svg width="38" height="12" viewBox="0 0 38 12"><text x="0" y="11" font-family="Arial" font-weight="bold" font-size="13" fill="currentColor">VISA</text></svg></button><button id="btn-mc" class="card-type-btn" onclick="setCardType('mastercard')"><span style="display:inline-flex;align-items:center;"><span style="display:inline-block;width:16px;height:16px;background:#EB001B;border-radius:50%;"></span><span style="display:inline-block;width:16px;height:16px;background:#F79E1B;border-radius:50%;margin-left:-6px;"></span></span></button></div><div class="card-visual mb-5"><div><p class="text-white text-[10px] opacity-60 mb-0.5">Card Number</p><p id="card-preview-num" class="text-white text-sm tracking-widest font-medium">•••• •••• •••• ••••</p></div><div id="card-logo-display"><span class="text-white font-bold italic text-lg tracking-wider">VISA</span></div></div><div class="mb-3"><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Cardholder Name</label><input id="p-name" type="text" class="form-input" placeholder="SARA AHMED"></div><div class="mb-3"><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Card Number</label><input id="p-cardnum" type="text" class="form-input" placeholder="0000 0000 0000 0000" maxlength="19" oninput="formatCard(this)"></div><div class="grid grid-cols-2 gap-3 mb-6"><div><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">Expiry Date</label><input id="p-expiry" type="text" class="form-input" placeholder="MM / YY" maxlength="7" oninput="formatExpiry(this)"></div><div><label class="text-[10px] tracking-[0.15em] uppercase text-brown-tan block mb-1.5">CVV</label><input id="p-cvv" type="password" class="form-input" placeholder="•••" maxlength="4"></div></div><div class="border border-[#D8CFC4] bg-[#FDFAF6] p-4 mb-5 rounded-sm"><p class="text-[11px] tracking-[0.15em] uppercase text-brown-tan mb-3">Order Summary</p><div id="pay-items-list" class="text-[12px] text-brown-tan mb-2 space-y-1"></div><div class="border-t border-[#D8CFC4] pt-2 mt-2 flex justify-between text-sm font-semibold text-brown-dark"><span>Total (incl. shipping)</span><span id="pay-total"></span></div></div><div class="flex gap-3"><button onclick="goStep(2)" class="flex-none border border-[#D8CFC4] text-brown-tan text-[11px] uppercase px-6 py-3.5">← Back</button><button onclick="placeOrder()" class="flex-1 bg-brown-dark text-white text-[11px] tracking-[0.2em] uppercase py-3.5 hover:bg-brown-mid transition-colors">Place Order</button></div></div>
+      <div id="step-4" style="display:none;" class="text-center py-6"><div class="check-circle"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div><h3 class="font-playfair text-brown-dark text-2xl mb-2">Order Placed!</h3><p id="confirm-order-num" class="text-[12px] text-brown-tan mb-6"></p><div id="confirm-summary" class="text-left border border-[#D8CFC4] bg-[#FDFAF6] p-5 rounded-sm mb-6 text-[13px]"></div><button onclick="closeModal()" class="bg-brown-dark text-white text-[11px] tracking-[0.2em] uppercase px-12 py-3.5 hover:bg-brown-mid transition-colors">Continue Shopping</button></div>
+    </div>
+  </div>
+</div>
+<script>
+const PRODUCTS={rose:{name:'Rose Candle — Rose',img:'examples.png',price:599,desc:'Classic rose with warm floral notes'},lavender:{name:'Rose Candle — Lavender',img:'lavander.png',price:599,desc:'Calming lavender for rest & relaxation'},vanilla:{name:'Rose Candle — Vanilla',img:'vanilla.png',price:599,desc:'Warm, sweet vanilla comfort'},coconut:{name:'Rose Candle — Coconut',img:'coconut.png',price:599,desc:'Light tropical coconut sweetness'},sandalwood:{name:'Rose Candle — Sandalwood',img:'Sandalwood.png',price:699,desc:'Deep earthy sandalwood warmth'},citrus:{name:'Rose Candle — Citrus',img:'types of several flavors.png',price:599,desc:'Fresh citrus burst, energising atmosphere'}};
+let cart={},mainProductId,shippingCost=0;
+function openModal(id){mainProductId=id;cart={};cart[id]=1;shippingCost=0;goStep(1);renderCart();document.getElementById('shop-modal').classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){document.getElementById('shop-modal').classList.remove('open');document.body.style.overflow='';}
+function goStep(n){[1,2,3,4].forEach(i=>{document.getElementById('step-'+i).style.display=i===n?'':'none';document.getElementById('dot-'+i).className='step-dot '+(i<n?'done':i===n?'active':'pending');if(i<4)document.getElementById('line-'+i).className='step-line '+(i<n?'done':'');document.getElementById('label-'+i).className=i===n?'font-medium text-brown-dark':'text-brown-tan';});if(n===2)renderShippingStep();if(n===3)renderPaymentStep();if(n===4)renderConfirmation();}
+function renderCart(){const p=PRODUCTS[mainProductId];document.getElementById('cart-img').src=p.img;document.getElementById('cart-name').textContent=p.name;document.getElementById('cart-desc').textContent=p.desc;document.getElementById('qty-main').textContent=cart[mainProductId]||1;updateCartPrice();renderAddItems();}
+function renderAddItems(){const grid=document.getElementById('add-items-grid');grid.innerHTML='';Object.keys(PRODUCTS).forEach(id=>{if(id===mainProductId)return;const p=PRODUCTS[id];const qty=cart[id]||0;const div=document.createElement('div');div.style.cssText='border:1px solid '+(qty>0?'#C4956A':'#E0D8D0')+';background:'+(qty>0?'#FDF5EC':'#FDFAF6')+';padding:8px;border-radius:2px;';div.innerHTML=`<div style="display:flex;align-items:center;gap:8px;"><img src="${p.img}" style="width:40px;height:40px;object-fit:cover;border-radius:2px;flex:none;"><div><p style="font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#2C1810;font-weight:600;">${p.name.split('— ')[1]}</p><p style="font-size:11px;color:#4A2512;">${p.price} EGP</p></div></div><div style="display:flex;align-items:center;gap:4px;margin-top:6px;"><button onclick="changeQty('${id}',-1)" class="qty-btn" style="width:24px;height:24px;font-size:14px;">−</button><span id="qty-${id}" style="width:28px;text-align:center;font-size:12px;font-weight:600;color:#2C1810;">${qty}</span><button onclick="changeQty('${id}',1)" class="qty-btn" style="width:24px;height:24px;font-size:14px;">+</button></div>`;grid.appendChild(div);});}
+function changeQty(id,delta){const realId=id==='main'?mainProductId:id;const cur=cart[realId]||0;const next=Math.max(id==='main'?1:0,cur+delta);if(next===0)delete cart[realId];else cart[realId]=next;if(id==='main')document.getElementById('qty-main').textContent=next;else{const el=document.getElementById('qty-'+realId);if(el)el.textContent=next;}renderAddItems();updateCartPrice();}
+function cartSubtotal(){return Object.entries(cart).reduce((s,[id,q])=>s+PRODUCTS[id].price*q,0);}
+function updateCartPrice(){document.getElementById('cart-price').textContent=(PRODUCTS[mainProductId].price*(cart[mainProductId]||1))+' EGP';document.getElementById('subtotal').textContent=cartSubtotal()+' EGP';}
+function updateShipping(){shippingCost=parseInt(document.getElementById('s-gov').value)||0;const sub=cartSubtotal();document.getElementById('ship-cost').textContent=shippingCost?shippingCost+' EGP':'— EGP';document.getElementById('ship-total').textContent=shippingCost?(sub+shippingCost)+' EGP':'— EGP';}
+function renderShippingStep(){document.getElementById('ship-subtotal').textContent=cartSubtotal()+' EGP';updateShipping();}
+function renderPaymentStep(){document.getElementById('pay-items-list').innerHTML=Object.entries(cart).map(([id,q])=>`<div style="display:flex;justify-content:space-between;"><span>${PRODUCTS[id].name.split('— ')[1]} × ${q}</span><span>${PRODUCTS[id].price*q} EGP</span></div>`).join('')+`<div style="display:flex;justify-content:space-between;"><span>Shipping</span><span>${shippingCost||'—'} EGP</span></div>`;document.getElementById('pay-total').textContent=(cartSubtotal()+shippingCost)+' EGP';}
+function renderConfirmation(){const orderNum='RC-'+Date.now().toString().slice(-6);document.getElementById('confirm-order-num').textContent='Order #'+orderNum;const govText=document.getElementById('s-gov').options[document.getElementById('s-gov').selectedIndex]?.text?.split(' — ')[0]||'';document.getElementById('confirm-summary').innerHTML=`<p style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#C4956A;margin-bottom:10px;">Order Details</p>${Object.entries(cart).map(([id,q])=>`<div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span style="color:#4A2512;">${PRODUCTS[id].name} × ${q}</span><span style="font-weight:600;color:#2C1810;">${PRODUCTS[id].price*q} EGP</span></div>`).join('')}<div style="border-top:1px solid #D8CFC4;padding-top:8px;margin-top:8px;display:flex;justify-content:space-between;"><span style="color:#C4956A;">Shipping to ${govText}</span><span>${shippingCost} EGP</span></div><div style="display:flex;justify-content:space-between;font-weight:700;margin-top:6px;color:#2C1810;"><span>Total</span><span>${cartSubtotal()+shippingCost} EGP</span></div>`;}
+function formatCard(el){let v=el.value.replace(/\D/g,'').slice(0,16);el.value=v.replace(/(.{4})/g,'$1 ').trim();document.getElementById('card-preview-num').textContent=el.value||'•••• •••• •••• ••••';}
+function formatExpiry(el){let v=el.value.replace(/\D/g,'').slice(0,4);if(v.length>2)v=v.slice(0,2)+' / '+v.slice(2);el.value=v;}
+let currentCardType='visa';
+function setCardType(type){currentCardType=type;document.getElementById('btn-visa').className='card-type-btn'+(type==='visa'?' active':'');document.getElementById('btn-mc').className='card-type-btn'+(type==='mastercard'?' active':'');document.getElementById('card-logo-display').innerHTML=type==='visa'?'<span style="color:white;font-weight:bold;font-style:italic;font-size:18px;letter-spacing:2px;">VISA</span>':'<span style="display:inline-flex;"><span style="display:inline-block;width:20px;height:20px;background:#EB001B;border-radius:50%;"></span><span style="display:inline-block;width:20px;height:20px;background:#F79E1B;border-radius:50%;margin-left:-8px;"></span></span>';}
+function placeOrder(){const num=document.getElementById('p-cardnum').value.replace(/\s/g,'');if(num.length<16){alert('Please enter a valid 16-digit card number.');return;}if(document.getElementById('p-expiry').value.length<4){alert('Please enter the expiry date.');return;}if(document.getElementById('p-cvv').value.length<3){alert('Please enter the CVV.');return;}if(!document.getElementById('s-gov').value){alert('Please select a governorate.');return;}goStep(4);}
+document.getElementById('shop-modal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+</script>
+</body>
+</html>

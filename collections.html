@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections — Rose Candle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>tailwind.config={theme:{extend:{colors:{'cream':'#F5F0E8','brown-dark':'#2C1810','brown-mid':'#4A2512','brown-tan':'#C4956A','rose-red':'#C8402A'},fontFamily:{'playfair':['"Playfair Display"','serif'],'inter':['Inter','sans-serif']}}}}</script>
+  <style>body{background-color:#F5F0E8;}.coll-card{position:relative;overflow:hidden;}.coll-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}.coll-card:hover img{transform:scale(1.04);}</style>
+</head>
+<body class="font-inter">
+
+<!-- NAV -->
+<nav class="bg-brown-dark text-white">
+  <div class="flex items-center justify-between px-10" style="min-height:52px;">
+    <div class="flex items-center gap-7">
+      <a href="shop-all.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Shop All</a>
+      <a href="new-arrivals.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">New Arrivals</a>
+      <a href="collections.html" class="text-[10px] tracking-[0.18em] uppercase font-semibold">Collections</a>
+      <a href="scents.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Scents</a>
+    </div>
+    <a href="index.html" class="flex flex-col items-center py-1.5">
+      <img src="logo.png" alt="Rose Candle" class="h-9 w-9 rounded-full object-cover" style="background:#F5F0E8;">
+      <span class="text-[9px] tracking-[0.35em] uppercase font-playfair mt-0.5">Rose Candle</span>
+    </a>
+    <div class="flex items-center gap-7">
+      <a href="about.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">About</a>
+      <a href="gift-sets.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Gift Sets</a>
+      <a href="explore.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60 transition-opacity">Explore</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<section class="py-14 text-center px-10 bg-cream border-b border-[#D8CFC4]">
+  <p class="text-[10px] tracking-[0.3em] uppercase text-brown-tan mb-2">Curated for you</p>
+  <h1 class="font-playfair text-5xl text-brown-dark mb-3">Our Collections</h1>
+  <p class="text-[13px] text-brown-tan max-w-md mx-auto">Explore our carefully curated collections — from iconic rose scents to seasonal editions and perfect gift sets.</p>
+</section>
+
+<!-- COLLECTIONS GRID -->
+<section class="px-10 py-14">
+
+  <!-- Top 2: large equal panels -->
+  <div class="grid grid-cols-2 gap-6 mb-6 max-w-6xl mx-auto">
+
+    <!-- Rose Collection -->
+    <a href="rose-collection.html" class="coll-card block" style="height:400px;">
+      <img src="examples.png" alt="Rose Collection" style="object-position:center center;">
+      <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(44,24,16,.65) 40%,rgba(44,24,16,.1) 100%);"></div>
+      <div class="absolute top-6 left-6 text-white text-[10px] tracking-[0.25em] uppercase opacity-70">01</div>
+      <div class="absolute bottom-8 left-8 right-8">
+        <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-2">Signature</p>
+        <h2 class="font-playfair text-3xl text-white mb-2">Rose Collection</h2>
+        <p class="text-[12px] text-[#E0C8B8] mb-4">Our iconic rose candle — the one that started it all. Timeless, romantic, and endlessly elegant.</p>
+        <span class="inline-block border border-white text-white text-[10px] tracking-[0.2em] uppercase px-5 py-2 hover:bg-white hover:text-brown-dark transition-colors">Explore →</span>
+      </div>
+    </a>
+
+    <!-- Seasonal Scents -->
+    <a href="seasonal-scents.html" class="coll-card block" style="height:400px;">
+      <img src="types of several flavors.png" alt="Seasonal Scents" style="object-position:center 30%;">
+      <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(44,24,16,.65) 40%,rgba(44,24,16,.1) 100%);"></div>
+      <div class="absolute top-6 left-6 text-white text-[10px] tracking-[0.25em] uppercase opacity-70">02</div>
+      <div class="absolute bottom-8 left-8 right-8">
+        <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-2">Seasonal</p>
+        <h2 class="font-playfair text-3xl text-white mb-2">Seasonal Scents</h2>
+        <p class="text-[12px] text-[#E0C8B8] mb-4">Six carefully chosen fragrances — each one designed to match a mood, a memory, or a moment.</p>
+        <span class="inline-block border border-white text-white text-[10px] tracking-[0.2em] uppercase px-5 py-2 hover:bg-white hover:text-brown-dark transition-colors">Explore →</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- Bottom 2: wide short panels -->
+  <div class="grid grid-cols-2 gap-6 max-w-6xl mx-auto">
+
+    <!-- Gift Sets -->
+    <a href="gift-sets.html" class="coll-card block" style="height:280px;">
+      <img src="examples.png" alt="Gift Sets" style="object-position:center 60%;">
+      <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(44,24,16,.8) 0%,rgba(44,24,16,.3) 100%);"></div>
+      <div class="absolute top-6 left-6 text-white text-[10px] tracking-[0.25em] uppercase opacity-70">03</div>
+      <div class="absolute bottom-6 left-8 right-8">
+        <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Gifting</p>
+        <h2 class="font-playfair text-2xl text-white mb-3">Gift Sets</h2>
+        <p class="text-[12px] text-[#E0C8B8] mb-4">Beautifully packaged bundles — for the people who deserve the very best.</p>
+        <span class="inline-block border border-white text-white text-[10px] tracking-[0.2em] uppercase px-5 py-2 hover:bg-white hover:text-brown-dark transition-colors">Explore →</span>
+      </div>
+    </a>
+
+    <!-- Scent Guide -->
+    <a href="scents.html" class="coll-card block" style="height:280px;">
+      <img src="Sandalwood.png" alt="Scent Guide" style="object-position:center center;">
+      <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(44,24,16,.8) 0%,rgba(44,24,16,.3) 100%);"></div>
+      <div class="absolute top-6 left-6 text-white text-[10px] tracking-[0.25em] uppercase opacity-70">04</div>
+      <div class="absolute bottom-6 left-8 right-8">
+        <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Guide</p>
+        <h2 class="font-playfair text-2xl text-white mb-3">The Scent Guide</h2>
+        <p class="text-[12px] text-[#E0C8B8] mb-4">Not sure which scent is right for you? We'll help you find your perfect match.</p>
+        <span class="inline-block border border-white text-white text-[10px] tracking-[0.2em] uppercase px-5 py-2 hover:bg-white hover:text-brown-dark transition-colors">Explore →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-cream border-t border-[#D8CFC4] pt-10 pb-6 px-10 flex justify-between items-end">
+  <div class="flex gap-8">
+    <a href="shop-all.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Shop All</a>
+    <a href="gift-sets.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Gift Sets</a>
+    <a href="about.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Our Story</a>
+    <a href="explore.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Journal</a>
+  </div>
+  <p class="text-[10px] text-brown-tan">© 2024 Rose Candle. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

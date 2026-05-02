@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore — Rose Candle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>tailwind.config={theme:{extend:{colors:{'cream':'#F5F0E8','brown-dark':'#2C1810','brown-mid':'#4A2512','brown-tan':'#C4956A','rose-red':'#C8402A'},fontFamily:{'playfair':['"Playfair Display"','serif'],'inter':['Inter','sans-serif']}}}}</script>
+  <style>body{background-color:#F5F0E8;}.article-card img{transition:transform .4s ease;}.article-card:hover img{transform:scale(1.04);}</style>
+</head>
+<body class="font-inter">
+
+<!-- NAV -->
+<nav class="bg-brown-dark text-white">
+  <div class="flex items-center justify-between px-10" style="min-height:52px;">
+    <div class="flex items-center gap-7">
+      <a href="shop-all.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Shop All</a>
+      <a href="new-arrivals.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">New Arrivals</a>
+      <a href="collections.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Collections</a>
+      <a href="scents.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Scents</a>
+    </div>
+    <a href="index.html" class="flex flex-col items-center py-1.5">
+      <img src="logo.png" alt="Rose Candle" class="h-9 w-9 rounded-full object-cover" style="background:#F5F0E8;">
+      <span class="text-[9px] tracking-[0.35em] uppercase font-playfair mt-0.5">Rose Candle</span>
+    </a>
+    <div class="flex items-center gap-7">
+      <a href="about.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">About</a>
+      <a href="gift-sets.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Gift Sets</a>
+      <a href="explore.html" class="text-[10px] tracking-[0.18em] uppercase font-semibold">Explore</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<section class="py-14 text-center px-10 border-b border-[#D8CFC4]">
+  <p class="text-[10px] tracking-[0.3em] uppercase text-brown-tan mb-2">Tips, guides & stories</p>
+  <h1 class="font-playfair text-5xl text-brown-dark mb-3">The Journal</h1>
+  <p class="text-[13px] text-brown-tan max-w-md mx-auto">Everything you need to know about candles — from care tips to scent pairings and gifting guides.</p>
+</section>
+
+<!-- FEATURED ARTICLE -->
+<section class="px-10 py-14 max-w-6xl mx-auto">
+  <div class="article-card grid grid-cols-2 gap-12 items-center mb-20 pb-20 border-b border-[#D8CFC4]">
+    <div class="overflow-hidden" style="height:400px;">
+      <img src="examples.png" alt="Candle Care" class="w-full h-full object-cover rounded-sm">
+    </div>
+    <div>
+      <span class="inline-block bg-rose-red text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1 mb-5">Featured</span>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-2">Candle Care</p>
+      <h2 class="font-playfair text-4xl text-brown-dark mb-4 leading-tight">The Art of Getting the Most from Your Candle</h2>
+      <p class="text-[13px] text-brown-tan leading-loose mb-6">A well-cared-for candle burns cleaner, lasts longer, and fills your space with a stronger, truer scent. Here's everything you need to know to get the most out of every jar.</p>
+      <div class="space-y-4 mb-8">
+        <div class="flex gap-4 items-start">
+          <div class="w-6 h-6 rounded-full bg-brown-tan flex items-center justify-center flex-none mt-0.5"><span class="text-white text-[10px] font-bold">1</span></div>
+          <div><h4 class="text-[12px] font-semibold text-brown-dark uppercase tracking-wider mb-1">The First Burn Rule</h4><p class="text-[12px] text-brown-tan leading-relaxed">On your very first burn, let the wax melt all the way to the edges of the jar. This creates a "memory pool" that prevents tunnelling on future burns. Allow at least 2–3 hours for this.</p></div>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="w-6 h-6 rounded-full bg-brown-tan flex items-center justify-center flex-none mt-0.5"><span class="text-white text-[10px] font-bold">2</span></div>
+          <div><h4 class="text-[12px] font-semibold text-brown-dark uppercase tracking-wider mb-1">Trim Your Wick</h4><p class="text-[12px] text-brown-tan leading-relaxed">Before each burn, trim the wick to 5mm. A shorter wick means a cleaner, slower burn with less soot. Use scissors or a wick trimmer.</p></div>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="w-6 h-6 rounded-full bg-brown-tan flex items-center justify-center flex-none mt-0.5"><span class="text-white text-[10px] font-bold">3</span></div>
+          <div><h4 class="text-[12px] font-semibold text-brown-dark uppercase tracking-wider mb-1">Burn Time Limit</h4><p class="text-[12px] text-brown-tan leading-relaxed">Never burn your candle for more than 4 hours at a time. Let it cool for at least 2 hours before relighting to preserve the fragrance quality.</p></div>
+        </div>
+      </div>
+      <a href="shop-all.html" class="inline-block bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-3 hover:bg-brown-mid transition-colors">Shop Our Candles</a>
+    </div>
+  </div>
+
+  <!-- 3 article grid -->
+  <div class="grid grid-cols-3 gap-8">
+
+    <!-- Article 2 -->
+    <div class="article-card">
+      <div class="overflow-hidden mb-5" style="height:220px;">
+        <img src="lavander.png" alt="Scent by Room" class="w-full h-full object-cover rounded-sm">
+      </div>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-2">Scent Guide</p>
+      <h3 class="font-playfair text-2xl text-brown-dark mb-3 leading-tight">Which Scent is Right for Every Room?</h3>
+      <p class="text-[12px] text-brown-tan leading-relaxed mb-4">Not all scents work equally well in every space. Here's our room-by-room guide to choosing the perfect fragrance for your home.</p>
+      <div class="space-y-2 text-[12px] text-brown-tan mb-5">
+        <p><strong class="text-brown-dark">Bedroom:</strong> Lavender or Sandalwood — calming scents that help you unwind.</p>
+        <p><strong class="text-brown-dark">Living Room:</strong> Rose or Vanilla — warm, welcoming aromas for social spaces.</p>
+        <p><strong class="text-brown-dark">Bathroom:</strong> Citrus or Coconut — fresh, clean scents that feel spa-like.</p>
+        <p><strong class="text-brown-dark">Home Office:</strong> Citrus — uplifting and energising for focus and productivity.</p>
+      </div>
+      <a href="scents.html" class="text-[10px] tracking-[0.2em] uppercase text-brown-dark underline hover:text-brown-tan">Browse All Scents →</a>
+    </div>
+
+    <!-- Article 3 -->
+    <div class="article-card">
+      <div class="overflow-hidden mb-5" style="height:220px;">
+        <img src="vanilla.png" alt="Gift Candles" class="w-full h-full object-cover rounded-sm">
+      </div>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-2">Gifting</p>
+      <h3 class="font-playfair text-2xl text-brown-dark mb-3 leading-tight">Why a Candle Is Always the Perfect Gift</h3>
+      <p class="text-[12px] text-brown-tan leading-relaxed mb-4">There's a reason candles are one of Egypt's most loved gifts. Here's how to choose the right one for every occasion — and every personality.</p>
+      <div class="space-y-2 text-[12px] text-brown-tan mb-5">
+        <p><strong class="text-brown-dark">For Her:</strong> Rose or Lavender — romantic, feminine, and timeless.</p>
+        <p><strong class="text-brown-dark">For Him:</strong> Sandalwood or Citrus — grounded and sophisticated.</p>
+        <p><strong class="text-brown-dark">For a New Home:</strong> Vanilla — warm and welcoming for any space.</p>
+        <p><strong class="text-brown-dark">For a Party Host:</strong> Our Complete Gift Set — a luxurious statement gift.</p>
+      </div>
+      <a href="gift-sets.html" class="text-[10px] tracking-[0.2em] uppercase text-brown-dark underline hover:text-brown-tan">See Gift Sets →</a>
+    </div>
+
+    <!-- Article 4 -->
+    <div class="article-card">
+      <div class="overflow-hidden mb-5" style="height:220px;">
+        <img src="Sandalwood.png" alt="Fragrance Notes" class="w-full h-full object-cover rounded-sm">
+      </div>
+      <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-2">Fragrance</p>
+      <h3 class="font-playfair text-2xl text-brown-dark mb-3 leading-tight">Understanding Fragrance Notes: Top, Middle & Base</h3>
+      <p class="text-[12px] text-brown-tan leading-relaxed mb-4">Every Rose Candle fragrance is built in three layers — each one revealing itself as the candle burns. Understanding fragrance notes helps you choose the scent you'll truly love.</p>
+      <div class="space-y-2 text-[12px] text-brown-tan mb-5">
+        <p><strong class="text-brown-dark">Top Notes:</strong> The first thing you smell — bright, fresh and fleeting (citrus, herbs).</p>
+        <p><strong class="text-brown-dark">Middle Notes:</strong> The heart of the fragrance — floral, spicy, or aromatic.</p>
+        <p><strong class="text-brown-dark">Base Notes:</strong> Long-lasting depth — vanilla, wood, amber and musk.</p>
+      </div>
+      <a href="scents.html" class="text-[10px] tracking-[0.2em] uppercase text-brown-dark underline hover:text-brown-tan">Explore Our Scents →</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="bg-brown-dark text-white py-14 px-10 text-center">
+  <p class="text-[10px] tracking-[0.3em] uppercase text-brown-tan mb-3">Stay in the know</p>
+  <h2 class="font-playfair italic text-3xl mb-3">Join the Rose Candle Community</h2>
+  <p class="text-[13px] text-brown-tan max-w-sm mx-auto mb-8">Get early access to new scents, exclusive offers, and candle care tips delivered to your inbox.</p>
+  <div class="flex max-w-sm mx-auto gap-0">
+    <input type="email" placeholder="Your email address" class="flex-1 px-4 py-3 text-[13px] text-brown-dark outline-none" style="background:#F5F0E8;">
+    <button class="bg-rose-red text-white text-[10px] tracking-[0.2em] uppercase px-6 py-3 hover:opacity-90 transition-opacity flex-none">Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-cream border-t border-[#D8CFC4] pt-10 pb-6 px-10 flex justify-between items-end">
+  <div class="flex gap-8">
+    <a href="shop-all.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Shop All</a>
+    <a href="scents.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Scent Guide</a>
+    <a href="gift-sets.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Gift Sets</a>
+    <a href="about.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Our Story</a>
+  </div>
+  <p class="text-[10px] text-brown-tan">© 2024 Rose Candle. All rights reserved.</p>
+</footer>
+</body>
+</html>

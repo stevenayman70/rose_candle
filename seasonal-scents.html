@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seasonal Scents — Rose Candle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>tailwind.config={theme:{extend:{colors:{'cream':'#F5F0E8','brown-dark':'#2C1810','brown-mid':'#4A2512','brown-tan':'#C4956A','rose-red':'#C8402A'},fontFamily:{'playfair':['"Playfair Display"','serif'],'inter':['Inter','sans-serif']}}}}</script>
+  <style>
+    body{background-color:#F5F0E8;}
+    .prod-img{transition:transform .5s ease;}
+    .prod-card:hover .prod-img{transform:scale(1.05);}
+    #modal-overlay{display:none;}
+    #modal-overlay.open{display:flex;}
+  </style>
+</head>
+<body class="font-inter">
+
+<!-- NAV -->
+<nav class="bg-brown-dark text-white">
+  <div class="flex items-center justify-between px-10" style="min-height:52px;">
+    <div class="flex items-center gap-7">
+      <a href="shop-all.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Shop All</a>
+      <a href="new-arrivals.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">New Arrivals</a>
+      <a href="collections.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Collections</a>
+      <a href="scents.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Scents</a>
+    </div>
+    <a href="index.html" class="flex flex-col items-center py-1.5">
+      <img src="logo.png" alt="Rose Candle" class="h-9 w-9 rounded-full object-cover" style="background:#F5F0E8;">
+      <span class="text-[9px] tracking-[0.35em] uppercase font-playfair mt-0.5">Rose Candle</span>
+    </a>
+    <div class="flex items-center gap-7">
+      <a href="about.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">About</a>
+      <a href="gift-sets.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Gift Sets</a>
+      <a href="explore.html" class="text-[10px] tracking-[0.18em] uppercase hover:opacity-60">Explore</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative overflow-hidden" style="height:460px;">
+  <img src="types of several flavors.png" alt="Seasonal Scents" class="absolute inset-0 w-full h-full object-cover" style="object-position:center 30%;">
+  <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(44,24,16,.72) 45%,rgba(44,24,16,.15) 100%);"></div>
+  <div class="relative z-10 flex flex-col items-center justify-end h-full text-center pb-16 px-10">
+    <p class="text-[10px] tracking-[0.35em] uppercase text-brown-tan mb-3">Curated by mood & moment</p>
+    <h1 class="font-playfair italic text-6xl text-white mb-4">Seasonal Scents</h1>
+    <p class="text-[14px] text-[#E0C8B8] max-w-lg leading-loose">Six carefully chosen fragrances — each one designed to match a mood, a memory, or a moment in time.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="py-14 text-center px-10 border-b border-[#D8CFC4]">
+  <p class="text-[10px] tracking-[0.3em] uppercase text-brown-tan mb-3">How we organise our scents</p>
+  <h2 class="font-playfair text-4xl text-brown-dark mb-4">Three Moods. Six Candles.</h2>
+  <p class="text-[13px] text-brown-tan max-w-xl mx-auto leading-loose">We believe fragrance should match the feeling you want to create. Our six seasonal scents are grouped into three mood families — so you can always find exactly the right one.</p>
+</section>
+
+<!-- COLLECTION SECTIONS -->
+<section class="px-10 py-16 max-w-6xl mx-auto">
+
+  <!-- GROUP 1: Spring Bloom -->
+  <div class="mb-20 pb-20 border-b border-[#D8CFC4]">
+    <div class="flex items-end justify-between mb-10">
+      <div>
+        <span class="inline-block bg-rose-red text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1 mb-3">Group 01</span>
+        <h2 class="font-playfair text-4xl text-brown-dark mb-2">Spring Bloom</h2>
+        <p class="text-[13px] text-brown-tan max-w-md leading-relaxed">Fresh, floral and uplifting — these scents are perfect for morning rituals, spring gatherings, and brightening any room.</p>
+      </div>
+      <p class="text-[11px] tracking-[0.2em] uppercase text-brown-tan">Rose & Citrus</p>
+    </div>
+    <div class="grid grid-cols-2 gap-10">
+
+      <!-- Rose -->
+      <div class="prod-card">
+        <div class="overflow-hidden rounded-sm mb-5" style="height:300px;">
+          <img src="examples.png" alt="Rose" class="prod-img w-full h-full object-cover">
+        </div>
+        <div class="flex items-start justify-between mb-2">
+          <div>
+            <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Floral</p>
+            <h3 class="font-playfair text-2xl text-brown-dark">Rose Candle</h3>
+          </div>
+          <span class="bg-rose-red text-white text-[9px] tracking-[0.2em] uppercase px-2 py-1 mt-1">Bestseller</span>
+        </div>
+        <p class="text-[12px] text-brown-tan leading-relaxed mb-2">The scent that started it all — rich rose petals, warm amber, and a whisper of white musk. Romantic, timeless, and endlessly loved.</p>
+        <div class="text-[11px] text-brown-tan mb-4">
+          <span class="text-brown-dark font-semibold">Top:</span> Fresh Rose Petals &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Heart:</span> Rose Absolute &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Base:</span> Amber & Musk
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="font-playfair text-xl text-brown-dark">599 EGP <span class="text-[11px] font-inter text-brown-tan ml-1">· 45–50 hr burn</span></p>
+          <button onclick="openModal('rose')" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-2.5 hover:bg-brown-mid transition-colors">Shop Now</button>
+        </div>
+      </div>
+
+      <!-- Citrus -->
+      <div class="prod-card">
+        <div class="overflow-hidden rounded-sm mb-5" style="height:300px;">
+          <img src="types of several flavors.png" alt="Citrus" class="prod-img w-full h-full object-cover">
+        </div>
+        <div class="flex items-start justify-between mb-2">
+          <div>
+            <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Fresh</p>
+            <h3 class="font-playfair text-2xl text-brown-dark">Citrus Candle</h3>
+          </div>
+          <span class="bg-brown-tan text-white text-[9px] tracking-[0.2em] uppercase px-2 py-1 mt-1">New</span>
+        </div>
+        <p class="text-[12px] text-brown-tan leading-relaxed mb-2">A burst of sun-ripened citrus — energising and uplifting. Perfect for home offices, kitchens, or any space that needs a refreshing lift.</p>
+        <div class="text-[11px] text-brown-tan mb-4">
+          <span class="text-brown-dark font-semibold">Top:</span> Lemon & Grapefruit &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Heart:</span> Orange Blossom &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Base:</span> Cedarwood
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="font-playfair text-xl text-brown-dark">599 EGP <span class="text-[11px] font-inter text-brown-tan ml-1">· 40–45 hr burn</span></p>
+          <button onclick="openModal('citrus')" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-2.5 hover:bg-brown-mid transition-colors">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GROUP 2: Golden Warmth -->
+  <div class="mb-20 pb-20 border-b border-[#D8CFC4]">
+    <div class="flex items-end justify-between mb-10">
+      <div>
+        <span class="inline-block bg-brown-tan text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1 mb-3">Group 02</span>
+        <h2 class="font-playfair text-4xl text-brown-dark mb-2">Golden Warmth</h2>
+        <p class="text-[13px] text-brown-tan max-w-md leading-relaxed">Sweet, creamy and comforting — these scents are made for cozy evenings, gifting, and filling your home with warmth.</p>
+      </div>
+      <p class="text-[11px] tracking-[0.2em] uppercase text-brown-tan">Vanilla & Coconut</p>
+    </div>
+    <div class="grid grid-cols-2 gap-10">
+
+      <!-- Vanilla -->
+      <div class="prod-card">
+        <div class="overflow-hidden rounded-sm mb-5" style="height:300px;">
+          <img src="vanilla.png" alt="Vanilla" class="prod-img w-full h-full object-cover">
+        </div>
+        <div class="mb-2">
+          <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Warm Sweet</p>
+          <h3 class="font-playfair text-2xl text-brown-dark">Vanilla Candle</h3>
+        </div>
+        <p class="text-[12px] text-brown-tan leading-relaxed mb-2">Soft, creamy vanilla that wraps you in comfort the moment it burns. The most welcoming scent for any new home or intimate gathering.</p>
+        <div class="text-[11px] text-brown-tan mb-4">
+          <span class="text-brown-dark font-semibold">Top:</span> Sweet Vanilla &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Heart:</span> Tonka Bean &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Base:</span> Sandalwood & Musk
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="font-playfair text-xl text-brown-dark">599 EGP <span class="text-[11px] font-inter text-brown-tan ml-1">· 45–50 hr burn</span></p>
+          <button onclick="openModal('vanilla')" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-2.5 hover:bg-brown-mid transition-colors">Shop Now</button>
+        </div>
+      </div>
+
+      <!-- Coconut -->
+      <div class="prod-card">
+        <div class="overflow-hidden rounded-sm mb-5" style="height:300px;">
+          <img src="coconut.png" alt="Coconut" class="prod-img w-full h-full object-cover">
+        </div>
+        <div class="mb-2">
+          <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Tropical</p>
+          <h3 class="font-playfair text-2xl text-brown-dark">Coconut Candle</h3>
+        </div>
+        <p class="text-[12px] text-brown-tan leading-relaxed mb-2">Light, tropical and effortlessly fresh — coconut brings a summery, spa-like feeling to any room. Perfect for bathrooms and bedrooms.</p>
+        <div class="text-[11px] text-brown-tan mb-4">
+          <span class="text-brown-dark font-semibold">Top:</span> Coconut Milk &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Heart:</span> Jasmine & Tiare &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Base:</span> Warm Musk
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="font-playfair text-xl text-brown-dark">599 EGP <span class="text-[11px] font-inter text-brown-tan ml-1">· 45–50 hr burn</span></p>
+          <button onclick="openModal('coconut')" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-2.5 hover:bg-brown-mid transition-colors">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GROUP 3: Deep & Earthy -->
+  <div class="mb-10">
+    <div class="flex items-end justify-between mb-10">
+      <div>
+        <span class="inline-block bg-brown-mid text-white text-[9px] tracking-[0.25em] uppercase px-3 py-1 mb-3">Group 03</span>
+        <h2 class="font-playfair text-4xl text-brown-dark mb-2">Deep & Earthy</h2>
+        <p class="text-[13px] text-brown-tan max-w-md leading-relaxed">Grounded, calming and sophisticated — these scents are ideal for relaxation, evening rituals, and gifting to those who prefer understated elegance.</p>
+      </div>
+      <p class="text-[11px] tracking-[0.2em] uppercase text-brown-tan">Sandalwood & Lavender</p>
+    </div>
+    <div class="grid grid-cols-2 gap-10">
+
+      <!-- Sandalwood -->
+      <div class="prod-card">
+        <div class="overflow-hidden rounded-sm mb-5" style="height:300px;">
+          <img src="Sandalwood.png" alt="Sandalwood" class="prod-img w-full h-full object-cover">
+        </div>
+        <div class="flex items-start justify-between mb-2">
+          <div>
+            <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Woody</p>
+            <h3 class="font-playfair text-2xl text-brown-dark">Sandalwood Candle</h3>
+          </div>
+          <span class="bg-brown-dark text-white text-[9px] tracking-[0.2em] uppercase px-2 py-1 mt-1">Premium</span>
+        </div>
+        <p class="text-[12px] text-brown-tan leading-relaxed mb-2">Rich, deep and grounding — sandalwood fills a room with a warm, smoky sophistication that lingers long after the flame is out.</p>
+        <div class="text-[11px] text-brown-tan mb-4">
+          <span class="text-brown-dark font-semibold">Top:</span> Bergamot &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Heart:</span> Sandalwood & Cedar &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Base:</span> Amber & Vetiver
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="font-playfair text-xl text-brown-dark">699 EGP <span class="text-[11px] font-inter text-brown-tan ml-1">· 50–55 hr burn</span></p>
+          <button onclick="openModal('sandalwood')" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-2.5 hover:bg-brown-mid transition-colors">Shop Now</button>
+        </div>
+      </div>
+
+      <!-- Lavender -->
+      <div class="prod-card">
+        <div class="overflow-hidden rounded-sm mb-5" style="height:300px;">
+          <img src="lavander.png" alt="Lavender" class="prod-img w-full h-full object-cover">
+        </div>
+        <div class="mb-2">
+          <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-1">Calming</p>
+          <h3 class="font-playfair text-2xl text-brown-dark">Lavender Candle</h3>
+        </div>
+        <p class="text-[12px] text-brown-tan leading-relaxed mb-2">The ultimate wind-down scent — pure lavender with herbal green and a soft powdery finish. Light it an hour before bed and let it do the rest.</p>
+        <div class="text-[11px] text-brown-tan mb-4">
+          <span class="text-brown-dark font-semibold">Top:</span> Fresh Lavender &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Heart:</span> Herbal Green &nbsp;·&nbsp;
+          <span class="text-brown-dark font-semibold">Base:</span> Powdery Musk
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="font-playfair text-xl text-brown-dark">599 EGP <span class="text-[11px] font-inter text-brown-tan ml-1">· 45–50 hr burn</span></p>
+          <button onclick="openModal('lavender')" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-8 py-2.5 hover:bg-brown-mid transition-colors">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- SHOP ALL CTA -->
+<section class="bg-brown-dark text-white py-16 text-center px-10">
+  <p class="text-[10px] tracking-[0.35em] uppercase text-brown-tan mb-3">Can't decide?</p>
+  <h2 class="font-playfair italic text-4xl mb-4">Get them all</h2>
+  <p class="text-[13px] text-[#E0C8B8] max-w-md mx-auto mb-8 leading-loose">Our Complete Gift Set brings all six seasonal scents together in one luxurious package — beautifully boxed and ready to give (or keep).</p>
+  <div class="flex gap-4 justify-center">
+    <a href="gift-sets.html" class="inline-block bg-rose-red text-white text-[10px] tracking-[0.2em] uppercase px-10 py-4 hover:opacity-90 transition-opacity">Shop Gift Sets</a>
+    <a href="shop-all.html" class="inline-block border border-white text-white text-[10px] tracking-[0.2em] uppercase px-10 py-4 hover:bg-white hover:text-brown-dark transition-colors">Shop All Candles</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-cream border-t border-[#D8CFC4] pt-10 pb-6 px-10 flex justify-between items-end">
+  <div class="flex gap-8">
+    <a href="shop-all.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Shop All</a>
+    <a href="collections.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Collections</a>
+    <a href="gift-sets.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Gift Sets</a>
+    <a href="explore.html" class="text-xs tracking-[0.2em] uppercase text-brown-dark font-semibold hover:opacity-60">Journal</a>
+  </div>
+  <p class="text-[10px] text-brown-tan">© 2024 Rose Candle. All rights reserved.</p>
+</footer>
+
+<!-- MODAL OVERLAY -->
+<div id="modal-overlay" class="fixed inset-0 z-50 items-center justify-center" style="background:rgba(44,24,16,0.7);">
+  <div id="modal-box" class="bg-cream relative overflow-y-auto" style="width:720px;max-height:88vh;border-radius:2px;">
+    <button onclick="closeModal()" class="absolute top-4 right-5 text-brown-tan hover:text-brown-dark text-2xl font-light z-10">✕</button>
+    <!-- STEP 1: CART -->
+    <div id="step-cart">
+      <div class="flex gap-6 p-8 border-b border-[#D8CFC4]">
+        <img id="m-img" src="" alt="" class="w-28 h-28 object-cover rounded-sm flex-none">
+        <div class="flex-1">
+          <p class="text-[9px] tracking-[0.3em] uppercase text-brown-tan mb-1">Rose Candle</p>
+          <h2 id="m-name" class="font-playfair text-2xl text-brown-dark mb-1"></h2>
+          <p id="m-desc" class="text-[12px] text-brown-tan mb-3"></p>
+          <div class="flex items-center gap-4">
+            <div class="flex items-center border border-[#D8CFC4]">
+              <button onclick="changeQty(-1)" class="px-3 py-1 text-brown-dark hover:bg-[#D8CFC4] text-lg">−</button>
+              <span id="m-qty" class="px-4 py-1 text-[13px] text-brown-dark border-x border-[#D8CFC4]">1</span>
+              <button onclick="changeQty(1)" class="px-3 py-1 text-brown-dark hover:bg-[#D8CFC4] text-lg">+</button>
+            </div>
+            <p id="m-price" class="font-playfair text-xl text-brown-dark"></p>
+          </div>
+        </div>
+      </div>
+      <div id="extra-items" class="px-8 pt-5 pb-2"></div>
+      <div class="px-8 pb-4">
+        <p class="text-[10px] tracking-[0.2em] uppercase text-brown-tan mb-4">Add More Flavors</p>
+        <div id="add-grid" class="grid grid-cols-3 gap-3"></div>
+      </div>
+      <div class="px-8 py-5 border-t border-[#D8CFC4] flex items-center justify-between">
+        <div><p class="text-[10px] text-brown-tan uppercase tracking-wider mb-1">Subtotal</p><p id="subtotal" class="font-playfair text-2xl text-brown-dark"></p></div>
+        <button onclick="goStep('shipping')" class="bg-rose-red text-white text-[10px] tracking-[0.2em] uppercase px-10 py-3 hover:opacity-90">Proceed to Checkout →</button>
+      </div>
+    </div>
+    <!-- STEP 2: SHIPPING -->
+    <div id="step-shipping" class="hidden p-8">
+      <p class="text-[9px] tracking-[0.3em] uppercase text-brown-tan mb-1">Checkout — Step 2 of 3</p>
+      <h2 class="font-playfair text-2xl text-brown-dark mb-6">Shipping Details</h2>
+      <div class="grid grid-cols-2 gap-4 mb-4">
+        <div><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">First Name</label><input type="text" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+        <div><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Last Name</label><input type="text" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+      </div>
+      <div class="mb-4"><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Phone Number</label><input type="tel" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+      <div class="mb-4"><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Street Address</label><input type="text" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+      <div class="grid grid-cols-2 gap-4 mb-6">
+        <div><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Governorate</label>
+          <select id="s-gov" onchange="updateShipping()" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white">
+            <option value="0">Select governorate…</option>
+            <option value="35">Cairo</option><option value="35">Giza</option>
+            <option value="40">Qalyubia</option>
+            <option value="45">Monufia</option>
+            <option value="50">Alexandria</option><option value="50">Sharqia</option><option value="50">Dakahlia</option><option value="50">Gharbia</option><option value="50">Beheira</option><option value="50">Ismailia</option>
+            <option value="55">Kafr El-Sheikh</option><option value="55">Damietta</option><option value="55">Faiyum</option>
+            <option value="60">Port Said</option><option value="60">Suez</option><option value="60">Beni Suef</option>
+            <option value="65">Minya</option>
+            <option value="70">Asyut</option><option value="70">Sohag</option><option value="70">Qena</option><option value="70">Luxor</option>
+            <option value="75">Aswan</option><option value="75">Red Sea</option><option value="75">North Sinai</option>
+            <option value="80">South Sinai</option><option value="80">Matrouh</option>
+            <option value="85">New Valley</option>
+          </select>
+        </div>
+        <div><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">City / District</label><input type="text" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+      </div>
+      <div class="border-t border-[#D8CFC4] pt-5 mb-6">
+        <div class="flex justify-between text-[13px] text-brown-tan mb-2"><span>Subtotal</span><span id="sh-sub"></span></div>
+        <div class="flex justify-between text-[13px] text-brown-tan mb-2"><span>Shipping</span><span id="sh-ship">Select governorate</span></div>
+        <div class="flex justify-between font-playfair text-xl text-brown-dark"><span>Total</span><span id="sh-total"></span></div>
+      </div>
+      <div class="flex gap-4">
+        <button onclick="goStep('cart')" class="border border-brown-dark text-brown-dark text-[10px] tracking-[0.2em] uppercase px-8 py-3 hover:bg-brown-dark hover:text-white transition-colors">← Back</button>
+        <button onclick="goStep('payment')" class="flex-1 bg-rose-red text-white text-[10px] tracking-[0.2em] uppercase py-3 hover:opacity-90">Continue to Payment →</button>
+      </div>
+    </div>
+    <!-- STEP 3: PAYMENT -->
+    <div id="step-payment" class="hidden p-8">
+      <p class="text-[9px] tracking-[0.3em] uppercase text-brown-tan mb-1">Checkout — Step 3 of 3</p>
+      <h2 class="font-playfair text-2xl text-brown-dark mb-6">Payment</h2>
+      <div class="flex gap-3 mb-6">
+        <button onclick="setPayType('card')" id="btn-card" class="flex-1 border-2 border-brown-dark py-3 text-[11px] tracking-wider uppercase text-brown-dark font-semibold">Credit / Debit Card</button>
+        <button onclick="setPayType('cod')" id="btn-cod" class="flex-1 border border-[#D8CFC4] py-3 text-[11px] tracking-wider uppercase text-brown-tan">Cash on Delivery</button>
+      </div>
+      <div id="card-fields">
+        <div class="mb-4"><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Name on Card</label><input type="text" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+        <div class="mb-4"><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Card Number</label>
+          <div class="relative"><input type="text" placeholder="0000 0000 0000 0000" maxlength="19" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white pr-20">
+            <div class="absolute right-3 top-1/2 -translate-y-1/2 flex gap-1">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/100px-Visa_Inc._logo.svg.png" alt="Visa" class="h-5 object-contain">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/100px-Mastercard-logo.svg.png" alt="MC" class="h-5 object-contain">
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mb-6">
+          <div><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">Expiry (MM/YY)</label><input type="text" placeholder="MM / YY" maxlength="7" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+          <div><label class="text-[10px] uppercase tracking-wider text-brown-tan block mb-1">CVV</label><input type="text" placeholder="•••" maxlength="4" class="w-full border border-[#D8CFC4] px-3 py-2 text-[13px] text-brown-dark outline-none bg-white"></div>
+        </div>
+      </div>
+      <div id="cod-msg" class="hidden mb-6 p-4 bg-[#EDE8E0] text-[13px] text-brown-tan leading-relaxed">Pay in cash when your order is delivered. Our courier will contact you to confirm the delivery time.</div>
+      <div class="border-t border-[#D8CFC4] pt-5 mb-6">
+        <div class="flex justify-between text-[13px] text-brown-tan mb-2"><span>Subtotal</span><span id="pay-sub"></span></div>
+        <div class="flex justify-between text-[13px] text-brown-tan mb-2"><span>Shipping</span><span id="pay-ship"></span></div>
+        <div class="flex justify-between font-playfair text-xl text-brown-dark"><span>Total</span><span id="pay-total"></span></div>
+      </div>
+      <div class="flex gap-4">
+        <button onclick="goStep('shipping')" class="border border-brown-dark text-brown-dark text-[10px] tracking-[0.2em] uppercase px-8 py-3 hover:bg-brown-dark hover:text-white transition-colors">← Back</button>
+        <button onclick="goStep('confirm')" class="flex-1 bg-rose-red text-white text-[10px] tracking-[0.2em] uppercase py-3 hover:opacity-90">Place Order</button>
+      </div>
+    </div>
+    <!-- STEP 4: CONFIRM -->
+    <div id="step-confirm" class="hidden p-12 text-center">
+      <div class="w-16 h-16 rounded-full bg-brown-tan flex items-center justify-center mx-auto mb-6">
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h2 class="font-playfair text-3xl text-brown-dark mb-3">Order Confirmed!</h2>
+      <p class="text-[13px] text-brown-tan leading-loose mb-8 max-w-sm mx-auto">Thank you for your order. We'll send you a confirmation shortly. Your candles will be hand-packed and dispatched within 1–2 business days.</p>
+      <button onclick="closeModal()" class="bg-brown-dark text-white text-[10px] tracking-[0.2em] uppercase px-10 py-3 hover:bg-brown-mid">Continue Shopping</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const PRODUCTS = {
+  rose:       {name:'Rose Candle — Rose',       img:'examples.png',                 price:599, desc:'Classic rose with warm floral notes'},
+  lavender:   {name:'Rose Candle — Lavender',   img:'lavander.png',                 price:599, desc:'Calming lavender for rest & relaxation'},
+  vanilla:    {name:'Rose Candle — Vanilla',    img:'vanilla.png',                  price:599, desc:'Warm, sweet vanilla comfort'},
+  coconut:    {name:'Rose Candle — Coconut',    img:'coconut.png',                  price:599, desc:'Light tropical coconut sweetness'},
+  sandalwood: {name:'Rose Candle — Sandalwood', img:'Sandalwood.png',               price:699, desc:'Deep earthy sandalwood warmth'},
+  citrus:     {name:'Rose Candle — Citrus',     img:'types of several flavors.png', price:599, desc:'Fresh citrus burst, energising atmosphere'}
+};
+let cart = {};
+let shippingCost = 0;
+
+function openModal(key) {
+  cart = {};
+  cart[key] = 1;
+  renderCart();
+  document.getElementById('modal-overlay').classList.add('open');
+  goStep('cart');
+}
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+}
+function changeQty(d) {
+  const mainKey = Object.keys(cart)[0];
+  cart[mainKey] = Math.max(1, (cart[mainKey] || 1) + d);
+  renderCart();
+}
+function addExtra(key) {
+  cart[key] = (cart[key] || 0) + 1;
+  renderCart();
+}
+function removeExtra(key) {
+  if (Object.keys(cart)[0] === key) return;
+  delete cart[key];
+  renderCart();
+}
+function renderCart() {
+  const keys = Object.keys(cart);
+  const mainKey = keys[0];
+  const p = PRODUCTS[mainKey];
+  document.getElementById('m-img').src = p.img;
+  document.getElementById('m-name').textContent = p.name;
+  document.getElementById('m-desc').textContent = p.desc;
+  document.getElementById('m-qty').textContent = cart[mainKey];
+  document.getElementById('m-price').textContent = (p.price * cart[mainKey]).toLocaleString() + ' EGP';
+  let sub = p.price * cart[mainKey];
+  let extraHTML = '';
+  keys.slice(1).forEach(k => {
+    const ep = PRODUCTS[k];
+    sub += ep.price * cart[k];
+    extraHTML += `<div class="flex items-center gap-3 mb-3 pb-3 border-b border-[#D8CFC4]">
+      <img src="${ep.img}" class="w-12 h-12 object-cover rounded-sm flex-none">
+      <div class="flex-1"><p class="text-[12px] font-semibold text-brown-dark">${ep.name}</p><p class="text-[11px] text-brown-tan">${ep.price} EGP × ${cart[k]}</p></div>
+      <button onclick="removeExtra('${k}')" class="text-brown-tan hover:text-rose-red text-lg">✕</button>
+    </div>`;
+  });
+  document.getElementById('extra-items').innerHTML = extraHTML;
+  document.getElementById('subtotal').textContent = sub.toLocaleString() + ' EGP';
+  document.getElementById('add-grid').innerHTML = Object.keys(PRODUCTS).filter(k => k !== mainKey).map(k => {
+    const ap = PRODUCTS[k];
+    return `<div class="border border-[#D8CFC4] p-2 text-center cursor-pointer hover:border-brown-tan transition-colors" onclick="addExtra('${k}')">
+      <img src="${ap.img}" class="w-full h-16 object-cover rounded-sm mb-1">
+      <p class="text-[10px] text-brown-dark">${ap.name.split('— ')[1]}</p>
+      <p class="text-[10px] text-brown-tan">${ap.price} EGP</p>
+    </div>`;
+  }).join('');
+}
+function getSubtotal() {
+  return Object.entries(cart).reduce((s,[k,q])=>s+PRODUCTS[k].price*q,0);
+}
+function updateShipping() {
+  shippingCost = parseInt(document.getElementById('s-gov').value) || 0;
+  const sub = getSubtotal();
+  document.getElementById('sh-sub').textContent = sub.toLocaleString() + ' EGP';
+  document.getElementById('sh-ship').textContent = shippingCost ? shippingCost + ' EGP' : 'Select governorate';
+  document.getElementById('sh-total').textContent = (sub + shippingCost).toLocaleString() + ' EGP';
+}
+function setPayType(t) {
+  document.getElementById('card-fields').classList.toggle('hidden', t !== 'card');
+  document.getElementById('cod-msg').classList.toggle('hidden', t !== 'cod');
+  document.getElementById('btn-card').className = t === 'card'
+    ? 'flex-1 border-2 border-brown-dark py-3 text-[11px] tracking-wider uppercase text-brown-dark font-semibold'
+    : 'flex-1 border border-[#D8CFC4] py-3 text-[11px] tracking-wider uppercase text-brown-tan';
+  document.getElementById('btn-cod').className = t === 'cod'
+    ? 'flex-1 border-2 border-brown-dark py-3 text-[11px] tracking-wider uppercase text-brown-dark font-semibold'
+    : 'flex-1 border border-[#D8CFC4] py-3 text-[11px] tracking-wider uppercase text-brown-tan';
+}
+function goStep(s) {
+  ['cart','shipping','payment','confirm'].forEach(id => {
+    const el = document.getElementById('step-' + id);
+    if (el) el.classList.add('hidden');
+  });
+  document.getElementById('step-' + s).classList.remove('hidden');
+  if (s === 'shipping') updateShipping();
+  if (s === 'payment') {
+    const sub = getSubtotal();
+    document.getElementById('pay-sub').textContent = sub.toLocaleString() + ' EGP';
+    document.getElementById('pay-ship').textContent = shippingCost ? shippingCost + ' EGP' : '—';
+    document.getElementById('pay-total').textContent = (sub + shippingCost).toLocaleString() + ' EGP';
+  }
+}
+document.getElementById('modal-overlay').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+</script>
+</body>
+</html>
