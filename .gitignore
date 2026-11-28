@@ -4,3 +4,25 @@ screenshot.png
 screenshot-modal-cart.png
 screenshot-modal-payment.png
 screenshot-modal-shipping.png
+
+# --- multi-laptop sync baseline ---
+node_modules/
+.next/
+.wrangler/
+.netlify/
+.venv/
+__pycache__/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
+*.zip
+*.rar
+*.7z
+*.remotion-in-progress
